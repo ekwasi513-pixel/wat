@@ -1,0 +1,24 @@
+PENSAWATICO WEBSITE — PUBLIC MEMBER REGISTRATION
+
+HOW MEMBERS REGISTER
+Anyone can open the website and submit their name, phone (optional), ministry (optional), and a note (optional). No account, email address, or password is required. New requests wait for church admin review. Approving a request adds the person to the member directory.
+
+STAFF ACCESS
+Church staff use the “Church staff sign-in” link to access the dashboard, attendance, reports, settings, and application approvals. The public form cannot read church records or other applications.
+
+FILES
+index.html                         Website page
+styles.css                         Website design
+script.js                          Public form, staff sign-in, and sync
+supabase-config.js                 Supabase project URL and publishable key
+supabase-setup.sql                 Shared church data and admin access rules
+supabase-public-registration.sql   Public insert-only registration table and RLS rules
+
+TURN ON PUBLIC REGISTRATION
+1. In Supabase, open SQL Editor and run all of supabase-public-registration.sql.
+2. Redeploy the updated website files together to your Vercel site. Keep supabase-config.js with the correct project URL and publishable key.
+3. Open the website in a private/incognito browser window to view the public registration form. Staff use the staff sign-in link.
+4. Authorized staff review pending applications on the dashboard. Approving an application adds it to the directory; declining marks it declined.
+
+PRIVACY
+The public role can only insert a pending registration. It cannot read or edit registrations, member records, attendance, reports, or settings. Only authorized church admins can review applications. The public form does not ask for an email or password.
